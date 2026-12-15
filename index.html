@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Malabrigo Beach</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- A. HEADER -->
+  <header class="site-header">
+    <span class="logo" aria-hidden="true">MB</span>
+    <div>
+      <h1>Malabrigo Beach</h1>
+      <p class="subtitle">A pebble beach and a Spanish-era lighthouse at the tip of Batangas</p>
+    </div>
+  </header>
+
+  <!-- B. NAVIGATION: -->
+  <nav class="main-nav" aria-label="Main navigation">
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main>
+
+    <!-- C. HOME -->
+    <section id="home" class="home">
+      <div>
+        <h2>Welcome!</h2>
+        <p class="lead">Malabrigo is a quiet coastal village in Lobo, Batangas, known for its rocky shore and its historic lighthouse. It is not a white-sand beach, and that is exactly what makes it memorable.</p>
+        <p>Welcome to my page about Malabrigo, my favorite place. Come along as I share where it is, the history behind it, and why it's worth your visit.</p>
+      </div>
+      <figure>
+        <img src="images/malagribo point.jpg" alt="Malabrigo Point, where the beach meets the lighthouse">
+        <figcaption>Malabrigo Point</figcaption>
+      </figure>
+    </section>
+
+    <!-- D. ABOUT -->
+    <section id="about">
+      <h2>About</h2>
+      <article>
+        <h3>Location</h3>
+        <p>Malabrigo is in Barangay Malabrigo, Lobo, Batangas, about 115 kilometers southeast of Manila. It sits at the southernmost tip of Batangas, looking out on the busy Verde Island Passage. Instead of fine white sand, the shore is covered in small to medium-sized stones, which gives the beach its rugged character. From the lighthouse viewpoint, you can see Verde Island and the ships passing through the strait.</p>
+      </article>
+      <article>
+        <h3>History</h3>
+        <p>The Malabrigo Point Lighthouse, also called Faro de Punta de Malabrigo, is one of 24 lighthouses built in the Philippines during the Spanish colonial period. It was built of brick and lime cement in the 1890s and designed by Guillermo Brockman. It still guides ships through the Verde Island Passage on their way to Batangas Bay or the Sibuyan Sea. In 2006, the National Historical Commission of the Philippines declared it a National Historical Landmark, and in 2014 the municipality of Lobo agreed with the Philippine Coast Guard to adopt the lighthouse and began renovating and repainting it.</p>
+      </article>
+      <article>
+        <h3>Why I like it</h3>
+        <p>What I like most about Malabrigo is that it feels different from the usual beach trip. The shore is rocky, the waves are strong, and the lighthouse stands above it all like a guardian. It is a peaceful place to slow down, take photos, and enjoy the sea breeze. I also like that visiting it means seeing a real piece of Philippine history, not just a place to swim.</p>
+      </article>
+    </section>
+
+    <!-- E. GALLERY -->
+    <section id="gallery">
+     <h2>Gallery</h2>
+      <div class="gallery-grid">
+        <figure><img src="images/lighthouse.jpg" alt="The white Malabrigo Point Lighthouse with a red roof under a blue sky"><figcaption>The Malabrigo Point Lighthouse</figcaption></figure>
+        <figure><img src="images/malabrigo.webp" alt="A pebble beach curving along a green hillside"><figcaption>The long pebble shoreline of Malabrigo</figcaption></figure>
+        <figure><img src="images/malabrigo1.jpg" alt="A large rock formation on the pebble shore beside the sea"><figcaption>A rock formation on the shore</figcaption></figure>
+        <figure><img src="images/malabrigo3.jpg" alt="Round stones covering the beach with a boat on the right"><figcaption>Smooth stones that cover the beach</figcaption></figure>
+        <figure><img src="images/malagribo5.jpg" alt="Wet stones at the water's edge with a boat in the distance"><figcaption>Waves washing over the stones</figcaption></figure>
+        <figure><img src="images/malagribo6.jpg" alt="A pebble shore beside a rocky hillside and the sea"><figcaption>The shoreline along the green hills</figcaption></figure>
+      </div>
+    </section>
+
+    <!-- F. CONTACT -->
+    <section id="contact">
+      <h2>Contact</h2>
+      <form id="contact-form" action="#contact" method="get">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+
+        <div class="buttons">
+          <button type="submit">Submit</button>
+          <button type="reset" class="secondary">Reset</button>
+        </div>
+      </form>
+    </section>
+
+  </main>
+
+  <!-- G. FOOTER -->
+  <footer>
+    <p>Camposano, Terrence William B.</p>
+    <p>CCS114 – Web Technologies | 1CS-A</p>
+    <p>&copy; 2026 Malabrigo Beach. All rights reserved.</p>
+    <p class="sources">Sources: <a href="https://en.wikipedia.org/wiki/Malabrigo_Point_Lighthouse">Wikipedia – Malabrigo Point Lighthouse</a>, <a href="https://heritage.iala.int/?p=46801">IALA Heritage</a></p>
+  </footer>
+
+</body>
+</html>
